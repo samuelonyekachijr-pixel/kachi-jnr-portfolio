@@ -111,6 +111,8 @@
     overflow-wrap: anywhere;
 }
 
+
+
 .portfolio-work .portfolio-work__body a {
     display: inline-flex;
     align-items: center;
@@ -181,4 +183,8 @@
     .portfolio-work .portfolio-work__card {
         transition: none;
     }
+}
+
+.button-rew:hover{
+    background-color:white;
 }

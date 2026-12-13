@@ -1,0 +1,212 @@
+*{
+    font-family:Arial, Helvetica, sans-serif;
+}
+/* Page and heading */
+.programmes {
+    padding-block: clamp(3rem, 8vw, 7rem);
+    background: #fff;
+}
+
+.programmes-title {
+    max-width: 42rem;
+    margin: 0 auto clamp(2.25rem, 6vw, 4rem);
+    text-align: center;
+}
+
+.programmes-title h1 {
+    color: var(--dark);
+    font-size: clamp(2.35rem, 6vw, 5rem);
+    letter-spacing: -0.055em;
+    line-height: 1.05;
+}
+
+.programmes-title p {
+    margin-top: 0.85rem;
+    color: var(--muted);
+    font-size: clamp(1rem, 2vw, 1.15rem);
+}
+
+/* Two cards per row */
+.programme-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: clamp(0.9rem, 3vw, 2rem);
+    max-width: 62rem;
+    margin-inline: auto;
+}
+
+/* White cards with layered shadows */
+.programme {
+    --card-space: clamp(1rem, 3.5vw, 2.5rem);
+
+    border: 1px solid #ecdee7;
+    border-radius: 16px;
+    background: #fff;
+    box-shadow:
+        0 3px 8px #3510260d,
+        0 18px 35px -14px #59143e38,
+        0 30px 55px -30px #2911253d;
+    transition:
+        transform 220ms ease,
+        box-shadow 260ms ease,
+        border-color 220ms ease;
+}
+
+.programme summary {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-content: center;
+    align-items: start;
+    gap: 0.45rem 1rem;
+    min-height: 10rem;
+    padding: var(--card-space);
+    border-radius: inherit;
+    list-style: none;
+    cursor: pointer;
+}
+
+.programme summary::-webkit-details-marker {
+    display: none;
+}
+
+.programme h2 {
+    grid-column: 1;
+    grid-row: 1;
+    color: var(--plum);
+    font-size: clamp(1.45rem, 3.3vw, 2.7rem);
+    line-height: 1.08;
+    overflow-wrap: anywhere;
+}
+
+.programme-note {
+    grid-column: 1;
+    grid-row: 2;
+    color: var(--muted);
+    line-height: 1.5;
+}
+
+.programme-toggle {
+    display: grid;
+    grid-column: 2;
+    grid-row: 1 / 3;
+    place-items: center;
+    align-self: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: var(--pink);
+    color: var(--plum);
+    font-size: 1.55rem;
+    line-height: 1;
+    transition: transform 250ms ease, background-color 220ms ease, color 220ms ease;
+}
+
+/* Open card */
+.programme[open] {
+    border-color: #ca9ab6;
+    box-shadow:
+        0 5px 12px #35102612,
+        0 22px 44px -16px #59143e50;
+}
+
+.programme[open] .programme-toggle {
+    transform: rotate(45deg);
+    background: var(--plum);
+    color: #fff;
+}
+
+.programme-details {
+    margin-inline: var(--card-space);
+    padding-block: 1rem var(--card-space);
+    border-top: 1px solid #ecdee7;
+    color: var(--muted);
+    overflow-wrap: anywhere;
+}
+
+.programme-details p + p {
+    margin-top: 0.85rem;
+}
+
+.programme-details strong {
+    display: block;
+    color: var(--dark);
+}
+
+.programme-calendar {
+    margin-top: clamp(2.25rem, 6vw, 4rem);
+    text-align: center;
+}
+
+/* Hover, touch, and open animations */
+@media (prefers-reduced-motion: no-preference) {
+    .programme:has(summary:active) {
+        transform: scale(0.97);
+        transition-duration: 100ms;
+    }
+
+    .programme[open] .programme-details {
+        animation: details-in 320ms ease both;
+    }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .programme:hover:not(:has(summary:active)) {
+        transform: translateY(-6px);
+        border-color: #ca9ab6;
+        box-shadow:
+            0 6px 14px #35102614,
+            0 26px 48px -16px #59143e50;
+    }
+}
+
+@keyframes details-in {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Keep two columns on phones and move the plus below the text. */
+@media (max-width: 560px) {
+    .programme {
+        --card-space: 0.85rem;
+        border-radius: 12px;
+    }
+
+    .programme summary {
+        grid-template-columns: minmax(0, 1fr);
+        align-content: start;
+        min-height: 12rem;
+        gap: 0.55rem;
+    }
+
+    .programme h2 {
+        font-size: clamp(1.15rem, 4.6vw, 1.45rem);
+    }
+
+    .programme-note,
+    .programme-details {
+        font-size: 0.875rem;
+    }
+
+    .programme-toggle {
+        grid-column: 1;
+        grid-row: 3;
+        width: 32px;
+        height: 32px;
+        font-size: 1.25rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .programme,
+    .programme-toggle {
+        transition: none;
+    }
+}

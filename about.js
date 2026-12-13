@@ -124,6 +124,21 @@ if (workShowcase) {
             goal: "Just HTML and CSS not responsive",
             demo: "./CAMP%20CODE/index.html",
             source: ""
+        },
+
+        login: {
+            title: "Login-page",
+            story: "A nice login page with a good javascript slider picture page",
+            goal: "Contains HTML and CSS with Javascript ",
+            demo: "./CAMP%20CODE/form-login.html",
+            source: ""
+        },
+        church: {
+            title: "My First work",
+            story: "A nice login page with a good javascript slider picture page",
+            goal: "Contains HTML and CSS with Javascript ",
+            demo: "./Voice of Faith/index.html",
+            source: ""
         }
     };
 

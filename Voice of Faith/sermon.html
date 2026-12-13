@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Watch the latest and previous sermons from Voices of Faith.">
+
+    <title>Sermons | Voices of Faith</title>
+
+    <link rel="icon" href="image/VOF.jpg">
+    <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="sermon.css">
+    <script src="sermons.js" defer></script>
+</head>
+
+<body id="top">
+    
+
+    <header class="header">
+        <div class="container header-row">
+            <a class="logo" href="index.html">
+                <img src="image/VOF.jpg" alt="" width="48" height="48">
+                <span>Voices of Faith</span>
+            </a>
+
+            <button class="menu" type="button" aria-controls="nav"
+                aria-expanded="false" hidden>
+                Menu
+            </button>
+
+            <nav class="nav" id="nav" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="about.html">Our Church</a>
+                <a href="sermon.html" aria-current="page">Sermons</a>
+                <a href="programmes.html">Programmes</a>
+                <a href="contact.html">Contacts</a>
+                <a href="calender.html">Calendar</a>
+                <a class="button" href="map.html">Plan Your Visit</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="sermon-hero" aria-labelledby="page-title">
+            <div class="container">
+                <h1 id="page-title">Sermons</h1>
+                <p>Watch the latest message or catch up on a sermon you missed.</p>
+            </div>
+            <img src="image/VOF.jpg" alt="">
+        </section>
+      
+        <div class="container sermons">
+    <section aria-labelledby="latest-title">
+        <h2 class="section-heading" id="latest-title">Latest Sermon</h2>
+
+        <article class="sermon featured">
+            <div class="video">
+                <button class="preview watch" type="button"
+                    aria-label="Play Choices We Make"
+                    aria-controls="latest-video">
+                    <img src="image/Preaching2.jfif" alt="" fetchpriority="high">
+                    <span class="play" aria-hidden="true"></span>
+                </button>
+
+                <iframe
+                    id="latest-video"
+                    data-src="https://www.youtube.com/embed/yiGAnQl-ke8?autoplay=1"
+                    title="Choices We Make by Billy Graham"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allow="autoplay; encrypted-media; picture-in-picture"
+                    allowfullscreen
+                    hidden>
+                </iframe>
+            </div>
+
+            <div class="sermon-text">
+                <h3>Choices We Make</h3>
+                <p class="sermon-meta">Pastor Godwin.</p>
+                <p>A message about putting your faith in Jesus.</p>
+
+                <button class="button watch" type="button"
+                    aria-controls="latest-video">
+                   <a href="https://www.youtube.com/watch?v=yiGAnQl-ke8" target="_blank">Watch Now</a>
+                </button>
+
+                  <!-- <a class="video-link" href="https://www.youtube.com/watch?v=yiGAnQl-ke8"
+                    target="_blank" rel="noopener">
+                    Open on YouTube ↗
+                </a> -->
+
+                
+            </div>
+        </article>
+    </section>
+
+    <section class="archive" aria-labelledby="archive-title">
+        <h2 class="section-heading" id="archive-title">Previous Sermons</h2>
+
+        <div class="sermon-grid">
+            <article class="sermon">
+                <div class="video">
+                    <button class="preview watch" type="button"
+                        aria-label="Play the sample sermon"
+                        aria-controls="archive-video">
+                        <img src="image/service1.jfif" alt="" loading="lazy">
+                        <span class="play" aria-hidden="true"></span>
+                    </button>
+
+                    <iframe
+                        id="archive-video"
+                        data-src="https://www.youtube.com/embed/yiGAnQl-ke8?autoplay=1"
+                        title="Sample sermon by Billy Graham"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allow="autoplay; encrypted-media; picture-in-picture"
+                        allowfullscreen
+                        hidden>
+                    </iframe>
+                </div>
+
+                <div class="sermon-text">
+                    <h3>The Power of Prayer</h3>
+                    <p class="sermon-meta">Pastor Godwin · Sample video for now</p>
+
+                    <a class="video-link" href="https://www.youtube.com/watch?v=yiGAnQl-ke8"
+                        target="_blank" rel="noopener">
+                        Open sample on YouTube ↗
+                    </a>
+                </div>
+            </article>
+
+            <article class="sermon">
+                <div class="video">
+                    <img class="video-cover"
+                        src="image/UNRESTRICTED%20PRAISE.jfif"
+                        alt="Congregation worshipping"
+                        loading="lazy">
+                </div>
+
+                <div class="sermon-text">
+                    <h3>A Heart of Thanksgiving</h3>
+                    <p class="sermon-meta">Pastor Godwin</p>
+                    <p>Recording coming soon.</p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <noscript>
+        <p class="sermon-notice">Use the YouTube links above to watch the available recordings.</p>
+    </noscript>
+</div>
+        
+    </main>
+
+   
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a class="logo" href="index.html">
+                        <img src="image/VOF.jpg" alt="" width="48" height="48" loading="lazy">
+                        <span>Voices of Faith</span>
+                    </a>
+                    <p>Join us for worship, prayer, and fellowship.</p>
+                </div>
+
+                <nav class="footer-links" aria-label="Explore">
+                    <h2>Explore</h2>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">Our Church</a>
+                    <a href="sermon.html" aria-current="page">Sermons</a>
+                    <a href="programmes.html">Programmes</a>
+                    <a href="contact.html">Contacts</a>
+                </nav>
+
+                <nav class="footer-links" aria-label="Visit and connect">
+                    <h2>Visit and Connect</h2>
+                    <a href="index.html#visit">Service Times &amp; Location</a>
+                    <a href="index.htmlcalender.html">Church Calendar</a>
+                </nav>
+            </div>
+
+            <div class="footer-bottom">
+                <small>&copy; Voices of Faith</small>
+                <a class="top-link" href="#top">Back to top ↑</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -222,6 +222,11 @@ h1 span {
   padding:10px;
 }
 
+.topbar-ii{
+  margin-left:10px;
+  margin-right:10px;
+}
+
 .skill-icon {
   display: grid;
   flex: 0 0 40px;

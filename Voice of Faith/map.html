@@ -1,0 +1,537 @@
+<link rel="stylesheet" href="style.css">
+<style>
+    /* =========================
+   CHURCH COLORS
+========================= */
+
+:root {
+    --plum: #48213f;
+    --deep-plum: #32152c;
+
+    --cream: #faf5ee;
+    --warm-cream: #f3e8dc;
+
+    --rose: #c97891;
+    --light-rose: #f7e6ec;
+
+    --gold: #c9a45c;
+
+    --white: #ffffff;
+
+    --text: #392d37;
+    --muted: #8b7b87;
+
+    --shadow: 0 15px 45px rgba(72, 33, 63, 0.10);
+}
+
+
+/* =========================
+   MAP SECTION
+========================= */
+
+.church-map {
+    padding: 80px 7%;
+
+    background: var(--cream);
+}
+
+
+/* =========================
+   MAP HEADING
+========================= */
+
+.map-heading {
+    text-align: center;
+
+    margin-bottom: 55px;
+}
+
+.map-label {
+    color: var(--rose);
+
+    font-size: 13px;
+
+    font-weight: bold;
+
+    letter-spacing: 4px;
+}
+
+.map-heading h1 {
+    font-family: Georgia, serif;
+
+    color: var(--plum);
+
+    font-size: 45px;
+
+    margin: 18px 0;
+}
+
+.map-heading p {
+    color: var(--muted);
+
+    font-size: 15px;
+
+    line-height: 1.8;
+
+    max-width: 600px;
+
+    margin: auto;
+}
+
+
+/* =========================
+   MAP CONTAINER
+========================= */
+
+.map-container {
+    display: grid;
+
+    grid-template-columns: 0.8fr 1.2fr;
+
+    max-width: 1200px;
+
+    margin: auto;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    background: var(--white);
+
+    box-shadow: var(--shadow);
+}
+
+
+/* =========================
+   MAP INFORMATION
+========================= */
+
+.map-info {
+    background: var(--plum);
+
+    padding: 45px 35px;
+
+    color: var(--white);
+}
+
+.map-small-title {
+    color: var(--gold);
+
+    font-size: 12px;
+
+    font-weight: bold;
+
+    letter-spacing: 3px;
+}
+
+.map-info h2 {
+    font-family: Georgia, serif;
+
+    font-size: 32px;
+
+    margin: 20px 0;
+}
+
+.map-info > p {
+    color: #d9c8d5;
+
+    font-size: 14px;
+
+    line-height: 1.9;
+
+    margin-bottom: 35px;
+}
+
+
+/* =========================
+   MAP DETAILS
+========================= */
+
+.map-detail {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 18px;
+
+    margin-bottom: 25px;
+}
+
+.map-icon {
+    width: 45px;
+    height: 45px;
+
+    min-width: 45px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background: var(--light-rose);
+
+    border-radius: 12px;
+}
+
+.map-icon i {
+    font-size: 20px;
+
+    font-style: normal;
+}
+
+.map-detail h3 {
+    font-size: 15px;
+
+    margin-bottom: 8px;
+
+    color: var(--white);
+}
+
+.map-detail p {
+    font-size: 13px;
+
+    color: #d9c8d5;
+
+    line-height: 1.8;
+}
+
+
+/* =========================
+   DIRECTIONS BUTTON
+========================= */
+
+.directions-btn {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    background: var(--gold);
+
+    color: var(--deep-plum);
+
+    text-decoration: none;
+
+    padding: 16px 22px;
+
+    border-radius: 10px;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    margin-top: 35px;
+
+    transition: 0.3s;
+}
+
+.directions-btn span {
+    font-size: 20px;
+}
+
+.directions-btn:hover {
+    background: var(--white);
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+
+/* =========================
+   GOOGLE MAP
+========================= */
+
+.map-frame {
+    min-height: 550px;
+
+    background: var(--warm-cream);
+
+    position: relative;
+}
+
+.map-frame iframe {
+    width: 100%;
+
+    height: 100%;
+
+    min-height: 550px;
+
+    border: none;
+
+    display: block;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 900px) {
+
+    .map-container {
+        grid-template-columns: 1fr;
+    }
+
+    .map-info {
+        padding: 35px;
+    }
+
+    .map-frame {
+        min-height: 400px;
+    }
+
+    .map-frame iframe {
+        min-height: 400px;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .church-map {
+        padding: 50px 15px;
+    }
+
+    .map-heading h1 {
+        font-size: 34px;
+    }
+
+    .map-info {
+        padding: 30px 22px;
+    }
+
+    .map-info h2 {
+        font-size: 27px;
+    }
+
+    .map-frame {
+        min-height: 320px;
+    }
+
+    .map-frame iframe {
+        min-height: 320px;
+    }
+
+}
+</style>
+
+
+   <header class="header">
+        <div class="container header-row">
+            <a class="logo" href="index.html">
+                <img src="image/VOF.jpg" alt="" width="56" height="56">
+                <span>Voices of Faith</span>
+            </a>
+
+            <button class="menu" type="button"
+                aria-controls="nav" aria-expanded="false" hidden>
+                Menu
+            </button>
+
+            <nav class="nav" id="nav" aria-label="Main navigation">
+                <a href="index.html" aria-current="page">Home</a>
+                <a href="about.html">Our Church</a>
+                <a href="sermon.html">Sermons</a>
+                <a href="programmes.html">Programmes</a>
+                <a href="contact.html">Contacts</a>
+                <a href="calender.html">Calendar</a>
+                <a class="button" href="map.html">Plan Your Visit</a>
+            </nav>
+        </div>
+    </header>   
+
+
+<section class="church-map">
+
+    <!-- Map Heading -->
+
+    <div class="map-heading">
+
+        <span class="map-label">
+            COME WORSHIP WITH US
+        </span>
+
+        <h1>Find Our Church</h1>
+
+        <p>
+            We would love to welcome you to our church.
+            Find us on the map and join us for worship.
+        </p>
+
+    </div>
+
+
+    <!-- Map Layout -->
+
+    <div class="map-container">
+
+        <!-- Church Information -->
+
+        <div class="map-info">
+
+            <span class="map-small-title">
+                VOICES OF FAITH
+            </span>
+
+            <h2>Visit Our Church</h2>
+
+            <p>
+                Come and experience the presence of God
+                with us in an atmosphere of worship,
+                fellowship and faith.
+            </p>
+
+
+            <!-- Address -->
+
+            <div class="map-detail">
+
+                <div class="map-icon">
+                    <i>📍</i>
+                </div>
+
+                <div>
+                    <h3>Our Location</h3>
+
+                    <p id="church-address">
+                        Enter your church address here
+                    </p>
+                </div>
+
+            </div>
+
+
+            <!-- Service Time -->
+
+            <div class="map-detail">
+
+                <div class="map-icon">
+                    <i>⛪</i>
+                </div>
+
+                <div>
+                    <h3>Sunday Service</h3>
+
+                    <p>
+                        9:00 AM
+                    </p>
+                </div>
+
+            </div>
+
+
+            <!-- Contact -->
+
+            <div class="map-detail">
+
+                <div class="map-icon">
+                    <i>☎</i>
+                </div>
+
+                <div>
+                    <h3>Contact Us</h3>
+
+                    <p>
+                        Add your church phone number
+                    </p>
+                </div>
+
+            </div>
+
+
+            <!-- Directions Button -->
+
+            <a href="#" id="directions-btn" class="directions-btn">
+
+                Get Directions
+
+                <span>↗</span>
+
+            </a>
+
+        </div>
+
+
+        <!-- Google Map -->
+
+        <div class="map-frame">
+
+            <iframe
+                id="church-map"
+                src="https://maps.google.com/maps?q=Voices%20of%20Faith%20Church&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Voices of Faith Church Location">
+            </iframe>
+
+        </div>
+
+    </div>
+
+</section>
+
+<script>
+    // =========================
+// CHURCH LOCATION
+// =========================
+
+// Replace this with your actual church address.
+
+const churchLocation = "Voices of Faith Church, Your Church Address";
+
+
+// =========================
+// MAP ELEMENTS
+// =========================
+
+const churchMap = document.getElementById("church-map");
+
+const directionsBtn = document.getElementById("directions-btn");
+
+const churchAddress = document.getElementById("church-address");
+
+
+// =========================
+// GOOGLE MAP
+// =========================
+
+function updateChurchMap() {
+
+    // Convert address into a URL-friendly format
+
+    const mapLocation = encodeURIComponent(churchLocation);
+
+
+    // Update the Google Maps iframe
+
+    churchMap.src =
+        `https://maps.google.com/maps?q=${mapLocation}&t=&z=15&ie=UTF8&iwloc=&output=embed`;
+
+
+    // Display church address
+
+    churchAddress.textContent = churchLocation;
+
+
+    // Update directions link
+
+    directionsBtn.href =
+        `https://www.google.com/maps/dir/?api=1&destination=${mapLocation}`;
+
+    directionsBtn.target = "_blank";
+
+    directionsBtn.rel = "noopener noreferrer";
+
+}
+
+
+// =========================
+// RUN MAP
+// =========================
+
+updateChurchMap();
+</script>

@@ -257,13 +257,27 @@ h1 em {
     border-radius: 14px;
 }
 
+.emmy{
+    text-decoration: none;
+}
+
+.button-rew:hover{
+    background-color:white;
+    color:rgb(255, 183, 0);
+}
+
 /* .portrait-letter {
     color: var(--gold);
     font-size: clamp(6rem, 15vw, 12rem);
     font-weight: 850;
     line-height: 1;
 } */
-
+ em{
+    font-style: normal;
+    text-decoration: underline;
+    color: #f9aa00;
+    font-weight: bolder;
+ }
 .portrait-art:has(img) .portrait-letter {
     opacity:.15;
 }
